@@ -1,3 +1,7 @@
+
+const TAX_RATE: f64 = 7.25;
+type Meters = i32;
+
 fn main() {
     let apples = 50;
     let oranges = 14 + 6;
@@ -21,4 +25,13 @@ fn main() {
     let shadowed_variable = 5;
     let shadowed_variable = shadowed_variable + 10; // Shadowing the previous variable
     println!("The value of the shadowed variable is: {}", shadowed_variable); // This will print 15
+
+    println!("The tax rate is {TAX_RATE}.");
+
+    let mile_race_length:Meters = 1600;
+    println!("The mile race is {mile_race_length} meters long");
+
+    // Complier directive
+    # [allow(unused_variables)]
+    let unused_variable = 10;
 }
